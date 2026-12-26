@@ -1,0 +1,210 @@
+{
+  "com.rjio.slc": {
+    "list": "Carrier",
+    "description": "Device SecureLock (JioSubsidyLock). Jio's carrier subsidy lock.\nEnrolled as Android Device Owner on subsidised Jio phones, so it can enforce policies on the whole device. While it is Device Owner, Android blocks removing it.\nIt disables itself after Jio's server ends the subsidy. If it is still active, contact Jio.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Unsafe"
+  },
+  "com.jio.myjio": {
+    "list": "Carrier",
+    "description": "MyJio. Jio account, recharge and services app. Available on Google Play.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Recommended"
+  },
+  "com.glance.lockscreenMLite": {
+    "list": "Oem",
+    "description": "Glance. Shows content and ads on the lock screen.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Recommended"
+  },
+  "com.longcheer.fst": {
+    "list": "Oem",
+    "description": "FST. Factory tool by Longcheer (the manufacturer) showing eFuse state and PayJoy device-lock information.\nOnly opened by dialler code 248607, and does nothing by default outside Latin American builds.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Advanced"
+  },
+  "com.ape.setupwizard": {
+    "list": "Oem",
+    "description": "Moto Setup. Motorola's first-boot setup wizard. Used again only after a factory reset.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Advanced"
+  },
+  "com.lc.motorola.coresettingsext": {
+    "list": "Oem",
+    "description": "MotoLegalSettings. Shows Motorola's legal information page in Settings.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Advanced"
+  },
+  "com.lc.motorola.android.providers.chromehomepageoverlay": {
+    "list": "Oem",
+    "description": "Overlay for Motorola's Chrome home page provider (default home page).",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Advanced"
+  },
+  "com.android.providers.partnerbookmarksoverlay": {
+    "list": "Oem",
+    "description": "Static resource overlay. Target: com.android.providers.partnerbookmarks. Preloaded browser bookmarks.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Advanced"
+  },
+  "com.motorola.launcher3.overlay": {
+    "list": "Oem",
+    "description": "Static resource overlay. Target: com.motorola.launcher3.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Expert"
+  },
+  "com.unisoc": {
+    "list": "Oem",
+    "description": "Unisoc framework resources (unisoc-res.apk). Used by the system framework.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Unsafe"
+  },
+  "com.unisoc.auto_generated_rro_product__": {
+    "list": "Oem",
+    "description": "Static resource overlay. Target: com.unisoc.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Unsafe"
+  },
+  "android.unisoc_framework_res.overlay": {
+    "list": "Oem",
+    "description": "Unisoc overlay for the Android framework resources.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Unsafe"
+  },
+  "android.go_unisoc_framework_res.overlay": {
+    "list": "Oem",
+    "description": "Unisoc overlay for the Android framework resources on Android Go devices.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Unsafe"
+  },
+  "android.overlay.systemui.go": {
+    "list": "Oem",
+    "description": "Static resource overlay. Target: com.android.systemui. Android Go settings.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Expert"
+  },
+  "com.android.wifi.unidialog": {
+    "list": "Oem",
+    "description": "UniWifiDialog. Dialogs shown by Unisoc's Wi-Fi service.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Expert"
+  },
+  "com.android.wifi.uniresources": {
+    "list": "Oem",
+    "description": "ServiceUniWifiResources. Resources for Unisoc's Wi-Fi service.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Unsafe"
+  },
+  "com.google.android.go.networkstack": {
+    "list": "Google",
+    "description": "Android Go version of com.google.android.networkstack. Provides IP services and connectivity checks.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Unsafe"
+  },
+  "com.google.android.go.networkstack.overlay": {
+    "list": "Google",
+    "description": "Overlay for com.google.android.go.networkstack.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Unsafe"
+  },
+  "com.google.android.go.captiveportallogin": {
+    "list": "Google",
+    "description": "Android Go version of com.google.android.captiveportallogin. Login pages on public Wi-Fi.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Advanced"
+  },
+  "com.google.android.go.overlay.captiveportallogin": {
+    "list": "Google",
+    "description": "Static resource overlay. Target: android. Selects the Android Go captive portal login app.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Expert"
+  },
+  "com.google.android.go.documentsui": {
+    "list": "Google",
+    "description": "Android Go version of com.google.android.documentsui. System file picker used by other apps.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Unsafe"
+  },
+  "com.google.android.overlay.gmsconfig.go": {
+    "list": "Google",
+    "description": "Static resource overlay. Target: android. Google defaults for Android Go.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Expert"
+  },
+  "com.google.android.overlay.gmsconfig.gallerygo": {
+    "list": "Google",
+    "description": "Static resource overlay. Target: android. Google defaults for Gallery Go.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Expert"
+  },
+  "com.google.android.overlay.gmsconfig.searchgo": {
+    "list": "Google",
+    "description": "Static resource overlay. Target: android. Google defaults for Google Go search.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Expert"
+  },
+  "com.google.mainline.go.primary": {
+    "list": "Google",
+    "description": "Metadata for Google Play system updates (primary module train) on Android Go. Contains no activities, services or receivers.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Expert"
+  },
+  "com.google.mainline.go.telemetry": {
+    "list": "Google",
+    "description": "Android Go version of com.google.mainline.telemetry. Contains no activities, services or receivers.",
+    "dependencies": [],
+    "neededBy": [],
+    "labels": [],
+    "removal": "Advanced"
+  }
+}
