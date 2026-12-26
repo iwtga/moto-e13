@@ -5,6 +5,7 @@ Read-only research on a stock, locked Moto E13 (XT2345-3, Unisoc T606, build TLA
 - [Updater crash: cause and fix](docs/01-ota-updater-crash.md)
 - [Hardware](docs/02-hardware.md)
 - [Firmware analysis](docs/03-firmware.md)
+- [Kernel source: what is published and what is missing](docs/04-kernel-source.md)
 - [Debloat entries](debloat/uad_issue_draft.md) for Universal Android Debloater
 
 No proprietary firmware or decompiled code is included.
