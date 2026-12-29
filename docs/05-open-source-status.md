@@ -22,7 +22,7 @@ A snapshot of what is and isn't possible on the Motorola Moto E13
 See [hardware](02-hardware.md) for detail. Key facts that matter for porting:
 
 - **SoC:** Unisoc T606 (UMS9230, `qogirl6`), 8× Cortex-A55/A75, Mali-G57.
-- **Storage:** UFS. **USB:** Type-C, MUSB controller (`sprd,ums9230-musb`).
+- **Storage:** eMMC (mmcblk0; some E13 units are UFS). **USB:** Type-C, MUSB controller (`sprd,ums9230-musb`).
 - **PMIC:** SC2730. **Charger:** TI bq25601 (0x6b). **Battery:** ~4915/4775 mAh (dual-sourced).
 - **Display + touch are dual-sourced** — each unit has one of:
   - ILITEK **ILI9882Q** panel (BOE) + ILITEK SPI touch, or
